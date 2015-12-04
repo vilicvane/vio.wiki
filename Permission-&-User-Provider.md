@@ -63,7 +63,7 @@ router.userProvider = new DemoUserProvider();
 
 ## Specify Route Permission Descriptor
 
-```
+```ts
 export default class extends Controller {
     @get({
         permission: DemoPermissionDescriptor.user
