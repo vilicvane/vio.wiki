@@ -29,7 +29,7 @@ export class DemoPermissionDescriptor extends PermissionDescriptor<DemoPermissio
 
 ## User Provider
 
-A user provider is like a middleware in express that takes care about how a request matches to a specific user. It has two methods: `get` and `authenticate`. Method `get` is used to get the active user from session, and method `authenticate` is used to get the user by authenticate with given credentials.
+A user provider is like a middleware in express that takes care about how a request matches to a specific user. It has two methods: `get` and `authenticate`. Method `get` is used to get the active user from session, and method `authenticate` is used to get the user by authenticating with given credentials.
 
 Whether VIO would call `get` or `authenticate` is determined by `authentication` in route options, and you can certainly do much more than username/password authentication inside user provider. Consider SMS verification as a permission privilege. 
 
@@ -59,4 +59,17 @@ export class DemoUserProvider implements UserProvider<RequestUser<DemoPermission
 
 ```ts
 router.userProvider = new DemoUserProvider();
+```
+
+## Specify Route Permission Descriptor
+
+```
+export default class extends Controller {
+    @get({
+        permission: DemoPermissionDescriptor.user
+    })
+    static foo() {
+        // ...
+    }
+}
 ```
