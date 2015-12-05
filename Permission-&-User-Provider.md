@@ -2,7 +2,7 @@
 
 VIO provides an easy, yet extendable way to manage permissions. And the core is `Permission` and `PermissionDescriptor`.
 
-`Permission` is not defined by VIO and could be any type based on your needs. `PermissionDescriptor` is an abstract class, and you'll need to extends it, and implement `validate` method that matches your own-defined `Permission`.
+`Permission` is not defined by VIO and could be any type based on your needs. `PermissionDescriptor` is an abstract class, and you'll need to extend it, and implement `validate` method that matches your own-defined `Permission`.
 
 Generally speaking: `Permission` is what a user has, it could be a simple string, as well as a more complex object containing roles and detailed privileges. And `PermissionDescriptor` describes how a permission could be sufficient.
 
