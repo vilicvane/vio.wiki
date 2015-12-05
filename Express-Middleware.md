@@ -12,7 +12,7 @@ let app = express();
 app.use('/static', express.static('/static'));
 app.use(bodyParser.json());
 
-let router = new VIO.Router(app);
+let router = new Router(app);
 
 app.listen(1337);
 ```
