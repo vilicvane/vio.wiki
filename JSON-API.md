@@ -67,5 +67,5 @@ return new Redirection('/api/new-place');
 
 See also:
 
-- [Permission & User Provider](/Permission-&-User-Provider)
-- [Error Transformer](/Error-Transformer)
+- [Permission & User Provider](./Permission-&-User-Provider)
+- [Error Transformer](./Error-Transformer)
