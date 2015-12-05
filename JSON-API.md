@@ -62,3 +62,10 @@ Or if what you really want is just a 302 redirection:
 ```ts
 return new Redirection('/api/new-place');
 ```
+
+--
+
+See also:
+
+- [Permission & User Provider](/Permission-&-User-Provider)
+- [Error Transformer](/Error-Transformer)
