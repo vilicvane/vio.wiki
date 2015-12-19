@@ -1,8 +1,8 @@
 # VIO Wiki
 
-## Basic Usage
+## Overall Usages
 
-See https://github.com/vilic/vio-minimum-demo.
+See <https://github.com/vilic/vio-demos>.
 
 ## API References
 
