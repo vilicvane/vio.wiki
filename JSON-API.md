@@ -16,7 +16,7 @@ import { Controller, get } from 'vio';
 
 export default class extends Controller {
     @get()
-    static test() {
+    test() {
         return {
             name: 'vio'
         };
