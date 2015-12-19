@@ -68,7 +68,7 @@ export default class extends Controller {
     @get({
         permission: DemoPermissionDescriptor.user
     })
-    static foo() {
+    foo() {
         // ...
     }
 }
